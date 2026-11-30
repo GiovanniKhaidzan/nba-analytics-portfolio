@@ -1,0 +1,301 @@
+SEASON,PLAYER_ID,PLAYER_NAME,TEAM_ID,TEAM_ABBREVIATION,TEAM_NAME,GAME_ID,GAME_DATE,MATCHUP,WL,MIN,FGM,FGA,FG3M,FTM,FTA,REB,AST,PTS,TIM,TIM_ABBR,OPP_ABBR,LAWAN,LOKASI,HASIL,MUSIM,PERINGKAT
+1960-61,77847,Bob Pettit,1610612737,STL,St. Louis Hawks,26000260,1961-02-18,STL @ DET,W,48,25,42.0,,7,9.0,28.0,,57,Atlanta Hawks,ATL,DET,Detroit Pistons,Tandang,Menang,1960-61,1
+1969-70,77074,Lou Hudson,1610612737,ATL,Atlanta Hawks,26900078,1969-11-10,ATL vs. CHI,W,38,25,34.0,,7,8.0,8.0,8.0,57,Atlanta Hawks,ATL,CHI,Chicago Bulls,Kandang,Menang,1969-70,2
+1985-86,1122,Dominique Wilkins,1610612737,ATL,Atlanta Hawks,28500921,1986-04-10,ATL vs. NJN,W,38,21,37.0,0.0,15,19.0,5.0,1.0,57,Atlanta Hawks,ATL,NJN,New Jersey Nets,Kandang,Menang,1985-86,3
+1986-87,1122,Dominique Wilkins,1610612737,ATL,Atlanta Hawks,28600216,1986-12-10,ATL vs. CHI,W,40,19,28.0,0.0,19,21.0,9.0,4.0,57,Atlanta Hawks,ATL,CHI,Chicago Bulls,Kandang,Menang,1986-87,4
+2021-22,1629027,Trae Young,1610612737,ATL,Atlanta Hawks,22100560,2022-01-03,ATL @ POR,L,37,17,26.0,7.0,15,15.0,4.0,14.0,56,Atlanta Hawks,ATL,POR,Portland Trail Blazers,Tandang,Kalah,2021-22,5
+1961-62,76912,Cliff Hagan,1610612737,STL,St. Louis Hawks,26100278,1962-02-11,STL vs. CIN,W,48,19,39.0,,17,17.0,14.0,,55,Atlanta Hawks,ATL,CIN,Cincinnati Royals,Kandang,Menang,1961-62,6
+1986-87,1122,Dominique Wilkins,1610612737,ATL,Atlanta Hawks,28600522,1987-02-03,ATL vs. BOS,W,47,19,34.0,0.0,16,20.0,5.0,2.0,54,Atlanta Hawks,ATL,BOS,Boston Celtics,Kandang,Menang,1986-87,7
+1986-87,1122,Dominique Wilkins,1610612737,ATL,Atlanta Hawks,28600394,1987-01-12,ATL vs. LAC,W,37,19,25.0,1.0,14,19.0,6.0,2.0,53,Atlanta Hawks,ATL,LAC,Los Angeles Clippers,Kandang,Menang,1986-87,8
+1958-59,77847,Bob Pettit,1610612737,STL,St. Louis Hawks,25800172,1959-01-20,STL vs. BOS,W,41,20,32.0,,12,16.0,19.0,,52,Atlanta Hawks,ATL,BOS,Boston Celtics,Kandang,Menang,1958-59,9
+1963-64,77847,Bob Pettit,1610612737,STL,St. Louis Hawks,26300060,1963-11-16,STL vs. BLT,W,44,20,29.0,,12,13.0,13.0,4.0,52,Atlanta Hawks,ATL,BLT,BLT,Kandang,Menang,1963-64,10
+1984-85,1449,Larry Bird,1610612738,BOS,Boston Celtics,28400746,1985-03-12,BOS @ ATL,W,43,22,36.0,1.0,15,16.0,7.0,3.0,60,Boston Celtics,BOS,ATL,Atlanta Hawks,Tandang,Menang,1984-85,1
+2020-21,1628369,Jayson Tatum,1610612738,BOS,Boston Celtics,22000950,2021-04-30,BOS vs. SAS,W,45,20,37.0,5.0,15,17.0,8.0,5.0,60,Boston Celtics,BOS,SAS,San Antonio Spurs,Kandang,Menang,2020-21,2
+1984-85,1450,Kevin McHale,1610612738,BOS,Boston Celtics,28400692,1985-03-03,BOS vs. DET,W,41,22,28.0,0.0,12,13.0,16.0,4.0,56,Boston Celtics,BOS,DET,Detroit Pistons,Kandang,Menang,1984-85,3
+2021-22,1628369,Jayson Tatum,1610612738,BOS,Boston Celtics,22100960,2022-03-06,BOS vs. BKN,W,41,16,30.0,8.0,14,17.0,5.0,3.0,54,Boston Celtics,BOS,BKN,Brooklyn Nets,Kandang,Menang,2021-22,4
+1982-83,1449,Larry Bird,1610612738,BOS,Boston Celtics,28200834,1983-03-30,BOS vs. IND,W,33,21,30.0,0.0,11,11.0,8.0,3.0,53,Boston Celtics,BOS,IND,Indiana Pacers,Kandang,Menang,1982-83,5
+2020-21,1628369,Jayson Tatum,1610612738,BOS,Boston Celtics,22000792,2021-04-09,BOS vs. MIN,W,41,16,25.0,6.0,15,16.0,10.0,4.0,53,Boston Celtics,BOS,MIN,Minnesota Timberwolves,Kandang,Menang,2020-21,6
+2016-17,202738,Isaiah Thomas,1610612738,BOS,Boston Celtics,21600494,2016-12-30,BOS vs. MIA,W,37,15,26.0,9.0,13,13.0,2.0,0.0,52,Boston Celtics,BOS,MIA,Miami Heat,Kandang,Menang,2016-17,7
+1965-66,77196,Sam Jones,1610612738,BOS,Boston Celtics,26500023,1965-10-29,BOS @ DET,L,0,21,35.0,,9,9.0,,,51,Boston Celtics,BOS,DET,Detroit Pistons,Tandang,Kalah,1965-66,8
+2021-22,1628369,Jayson Tatum,1610612738,BOS,Boston Celtics,22100699,2022-01-23,BOS @ WAS,W,33,18,28.0,9.0,6,6.0,10.0,7.0,51,Boston Celtics,BOS,WAS,Washington Wizards,Tandang,Menang,2021-22,9
+2022-23,1628369,Jayson Tatum,1610612738,BOS,Boston Celtics,22200656,2023-01-16,BOS @ CHA,W,40,15,23.0,7.0,14,14.0,9.0,5.0,51,Boston Celtics,BOS,CHA,Charlotte Hornets,Tandang,Menang,2022-23,10
+2021-22,202681,Kyrie Irving,1610612751,BKN,Brooklyn Nets,22101030,2022-03-15,BKN @ ORL,W,35,20,31.0,8.0,12,13.0,6.0,4.0,60,Brooklyn Nets,BKN,ORL,Orlando Magic,Tandang,Menang,2021-22,1
+2011-12,101114,Deron Williams,1610612751,NJN,New Jersey Nets,21100549,2012-03-04,NJN @ CHA,W,38,16,29.0,4.0,21,21.0,6.0,7.0,57,Brooklyn Nets,BKN,CHA,Charlotte Hornets,Tandang,Menang,2011-12,2
+2021-22,201142,Kevin Durant,1610612751,BKN,Brooklyn Nets,22101163,2022-04-02,BKN @ ATL,L,42,19,28.0,8.0,9,11.0,7.0,3.0,55,Brooklyn Nets,BKN,ATL,Atlanta Hawks,Tandang,Kalah,2021-22,3
+2019-20,202681,Kyrie Irving,1610612751,BKN,Brooklyn Nets,21900721,2020-01-31,BKN vs. CHI,W,32,19,23.0,7.0,9,10.0,5.0,5.0,54,Brooklyn Nets,BKN,CHI,Chicago Bulls,Kandang,Menang,2019-20,4
+2021-22,201142,Kevin Durant,1610612751,BKN,Brooklyn Nets,22101012,2022-03-13,BKN vs. NYK,W,43,19,37.0,4.0,11,12.0,6.0,9.0,53,Brooklyn Nets,BKN,NYK,New York Knicks,Kandang,Menang,2021-22,5
+1979-80,77710,Mike Newlin,1610612751,NJN,New Jersey Nets,27900352,1979-12-16,NJN vs. BOS,L,49,19,28.0,1.0,13,15.0,6.0,3.0,52,Brooklyn Nets,BKN,BOS,Boston Celtics,Kandang,Kalah,1979-80,6
+1981-82,78571,Ray Williams,1610612751,NJN,New Jersey Nets,28100932,1982-04-17,NJN @ DET,W,43,21,34.0,1.0,9,11.0,4.0,7.0,52,Brooklyn Nets,BKN,DET,Detroit Pistons,Tandang,Menang,1981-82,7
+2005-06,1713,Vince Carter,1610612751,NJN,New Jersey Nets,20500375,2005-12-23,NJN @ MIA,W,44,13,25.0,2.0,23,24.0,8.0,4.0,51,Brooklyn Nets,BKN,MIA,Miami Heat,Tandang,Menang,2005-06,8
+2019-20,1627747,Caris LeVert,1610612751,BKN,Brooklyn Nets,21900910,2020-03-03,BKN @ BOS,W,36,17,26.0,5.0,12,18.0,4.0,5.0,51,Brooklyn Nets,BKN,BOS,Boston Celtics,Tandang,Menang,2019-20,9
+2021-22,201142,Kevin Durant,1610612751,BKN,Brooklyn Nets,22100399,2021-12-12,BKN @ DET,W,41,16,31.0,5.0,14,15.0,7.0,9.0,51,Brooklyn Nets,BKN,DET,Detroit Pistons,Tandang,Menang,2021-22,10
+2018-19,202689,Kemba Walker,1610612766,CHA,Charlotte Hornets,21800225,2018-11-17,CHA vs. PHI,L,45,21,34.0,6.0,12,12.0,7.0,4.0,60,Charlotte Hornets,CHA,PHI,Philadelphia 76ers,Kandang,Kalah,2018-19,1
+2015-16,202689,Kemba Walker,1610612766,CHA,Charlotte Hornets,21500616,2016-01-18,CHA vs. UTA,W,47,16,33.0,6.0,14,15.0,9.0,8.0,52,Charlotte Hornets,CHA,UTA,Utah Jazz,Kandang,Menang,2015-16,2
+2024-25,1630163,LaMelo Ball,1610612766,CHA,Charlotte Hornets,22400268,2024-11-23,CHA @ MIL,L,40,17,38.0,6.0,10,13.0,5.0,10.0,50,Charlotte Hornets,CHA,MIL,Milwaukee Bucks,Tandang,Kalah,2024-25,3
+1996-97,779,Glen Rice,1610612766,CHH,Charlotte Hornets,29600858,1997-03-06,CHH vs. BOS,W,53,18,27.0,5.0,7,8.0,4.0,1.0,48,Charlotte Hornets,CHA,BOS,Boston Celtics,Kandang,Menang,1996-97,4
+2017-18,202689,Kemba Walker,1610612766,CHA,Charlotte Hornets,21700222,2017-11-17,CHA @ CHI,L,38,17,27.0,5.0,8,9.0,6.0,5.0,47,Charlotte Hornets,CHA,CHI,Chicago Bulls,Tandang,Kalah,2017-18,5
+2018-19,202689,Kemba Walker,1610612766,CHA,Charlotte Hornets,21800530,2018-12-29,CHA @ WAS,L,36,18,29.0,6.0,5,8.0,4.0,4.0,47,Charlotte Hornets,CHA,WAS,Washington Wizards,Tandang,Kalah,2018-19,6
+2018-19,202689,Kemba Walker,1610612766,CHA,Charlotte Hornets,21801159,2019-04-01,CHA @ UTA,L,37,15,28.0,4.0,13,15.0,5.0,3.0,47,Charlotte Hornets,CHA,UTA,Utah Jazz,Tandang,Kalah,2018-19,7
+2017-18,202689,Kemba Walker,1610612766,CHA,Charlotte Hornets,21701072,2018-03-22,CHA vs. MEM,W,28,13,18.0,10.0,10,10.0,3.0,4.0,46,Charlotte Hornets,CHA,MEM,Memphis Grizzlies,Kandang,Menang,2017-18,8
+2024-25,1628970,Miles Bridges,1610612766,CHA,Charlotte Hornets,22400904,2025-03-07,CHA vs. CLE,L,39,15,32.0,4.0,12,13.0,8.0,2.0,46,Charlotte Hornets,CHA,CLE,Cleveland Cavaliers,Kandang,Kalah,2024-25,9
+2023-24,1628970,Miles Bridges,1610612766,CHA,Charlotte Hornets,22300726,2024-02-07,CHA vs. TOR,L,38,17,27.0,6.0,5,7.0,8.0,7.0,45,Charlotte Hornets,CHA,TOR,Toronto Raptors,Kandang,Kalah,2023-24,10
+1989-90,893,Michael Jordan,1610612741,CHI,Chicago Bulls,28900931,1990-03-28,CHI @ CLE,W,50,23,37.0,2.0,21,23.0,18.0,6.0,69,Chicago Bulls,CHI,CLE,Cleveland Cavaliers,Tandang,Menang,1989-90,1
+1992-93,893,Michael Jordan,1610612741,CHI,Chicago Bulls,29200453,1993-01-16,CHI vs. ORL,L,47,27,49.0,1.0,9,11.0,6.0,1.0,64,Chicago Bulls,CHI,ORL,Orlando Magic,Kandang,Kalah,1992-93,2
+1986-87,893,Michael Jordan,1610612741,CHI,Chicago Bulls,28600668,1987-03-04,CHI @ DET,W,43,22,39.0,0.0,17,18.0,7.0,3.0,61,Chicago Bulls,CHI,DET,Detroit Pistons,Tandang,Menang,1986-87,3
+1986-87,893,Michael Jordan,1610612741,CHI,Chicago Bulls,28600921,1987-04-16,CHI vs. ATL,L,41,22,38.0,0.0,17,21.0,10.0,1.0,61,Chicago Bulls,CHI,ATL,Atlanta Hawks,Kandang,Kalah,1986-87,4
+1987-88,893,Michael Jordan,1610612741,CHI,Chicago Bulls,28700815,1988-04-03,CHI @ DET,W,42,21,27.0,0.0,17,19.0,4.0,6.0,59,Chicago Bulls,CHI,DET,Detroit Pistons,Tandang,Menang,1987-88,5
+1986-87,893,Michael Jordan,1610612741,CHI,Chicago Bulls,28600639,1987-02-26,CHI vs. NJN,W,37,16,25.0,0.0,26,27.0,8.0,3.0,58,Chicago Bulls,CHI,NJN,New Jersey Nets,Kandang,Menang,1986-87,6
+1992-93,893,Michael Jordan,1610612741,CHI,Chicago Bulls,29200308,1992-12-23,CHI vs. WAS,W,42,22,37.0,6.0,7,8.0,2.0,10.0,57,Chicago Bulls,CHI,WAS,Washington Wizards,Kandang,Menang,1992-93,7
+1971-72,78435,Chet Walker,1610612741,CHI,Chicago Bulls,27100484,1972-02-06,CHI vs. CIN,W,36,22,30.0,,12,13.0,4.0,2.0,56,Chicago Bulls,CHI,CIN,Cincinnati Royals,Kandang,Menang,1971-72,8
+1986-87,893,Michael Jordan,1610612741,CHI,Chicago Bulls,28600790,1987-03-24,CHI vs. PHL,W,44,22,32.0,0.0,12,15.0,7.0,3.0,56,Chicago Bulls,CHI,PHL,PHL,Kandang,Menang,1986-87,9
+1994-95,893,Michael Jordan,1610612741,CHI,Chicago Bulls,29400926,1995-03-28,CHI @ NYK,W,39,21,37.0,3.0,10,11.0,4.0,2.0,55,Chicago Bulls,CHI,NYK,New York Knicks,Tandang,Menang,1994-95,10
+2022-23,1628378,Donovan Mitchell,1610612739,CLE,Cleveland Cavaliers,22200552,2023-01-02,CLE vs. CHI,W,50,22,34.0,7.0,20,25.0,8.0,11.0,71,Cleveland Cavaliers,CLE,CHI,Chicago Bulls,Kandang,Menang,2022-23,1
+2014-15,202681,Kyrie Irving,1610612739,CLE,Cleveland Cavaliers,21400964,2015-03-12,CLE @ SAS,W,47,20,32.0,7.0,10,10.0,3.0,5.0,57,Cleveland Cavaliers,CLE,SAS,San Antonio Spurs,Tandang,Menang,2014-15,2
+2017-18,2544,LeBron James,1610612739,CLE,Cleveland Cavaliers,21700122,2017-11-03,CLE @ WAS,W,43,23,34.0,2.0,9,9.0,11.0,7.0,57,Cleveland Cavaliers,CLE,WAS,Washington Wizards,Tandang,Menang,2017-18,3
+2004-05,2544,LeBron James,1610612739,CLE,Cleveland Cavaliers,20400977,2005-03-20,CLE @ TOR,L,48,18,36.0,6.0,14,15.0,10.0,5.0,56,Cleveland Cavaliers,CLE,TOR,Toronto Raptors,Tandang,Kalah,2004-05,4
+2008-09,2544,LeBron James,1610612739,CLE,Cleveland Cavaliers,20800818,2009-02-20,CLE @ MIL,W,40,16,29.0,8.0,15,22.0,5.0,9.0,55,Cleveland Cavaliers,CLE,MIL,Milwaukee Bucks,Tandang,Menang,2008-09,5
+2014-15,202681,Kyrie Irving,1610612739,CLE,Cleveland Cavaliers,21400681,2015-01-28,CLE vs. POR,W,39,17,36.0,11.0,10,10.0,4.0,5.0,55,Cleveland Cavaliers,CLE,POR,Portland Trail Blazers,Kandang,Menang,2014-15,6
+2005-06,2544,LeBron James,1610612739,CLE,Cleveland Cavaliers,20500287,2005-12-10,CLE @ MIL,L,43,19,29.0,5.0,9,10.0,7.0,7.0,52,Cleveland Cavaliers,CLE,MIL,Milwaukee Bucks,Tandang,Kalah,2005-06,7
+2008-09,2544,LeBron James,1610612739,CLE,Cleveland Cavaliers,20800724,2009-02-04,CLE @ NYK,W,44,17,33.0,2.0,16,19.0,9.0,11.0,52,Cleveland Cavaliers,CLE,NYK,New York Knicks,Tandang,Menang,2008-09,8
+2005-06,2544,LeBron James,1610612739,CLE,Cleveland Cavaliers,20500582,2006-01-21,CLE @ UTA,W,42,19,35.0,4.0,9,11.0,5.0,8.0,51,Cleveland Cavaliers,CLE,UTA,Utah Jazz,Tandang,Menang,2005-06,9
+2007-08,2544,LeBron James,1610612739,CLE,Cleveland Cavaliers,20700558,2008-01-15,CLE @ MEM,W,47,18,28.0,6.0,9,16.0,8.0,9.0,51,Cleveland Cavaliers,CLE,MEM,Memphis Grizzlies,Tandang,Menang,2007-08,10
+2023-24,1629029,Luka Dončić,1610612742,DAL,Dallas Mavericks,22300634,2024-01-26,DAL @ ATL,W,45,25,33.0,8.0,15,16.0,10.0,7.0,73,Dallas Mavericks,DAL,ATL,Atlanta Hawks,Tandang,Menang,2023-24,1
+2022-23,1629029,Luka Dončić,1610612742,DAL,Dallas Mavericks,22200512,2022-12-27,DAL vs. NYK,W,47,21,31.0,2.0,16,22.0,21.0,10.0,60,Dallas Mavericks,DAL,NYK,New York Knicks,Kandang,Menang,2022-23,2
+2004-05,1717,Dirk Nowitzki,1610612742,DAL,Dallas Mavericks,20400222,2004-12-02,DAL vs. HOU,W,49,15,32.0,2.0,21,22.0,16.0,2.0,53,Dallas Mavericks,DAL,HOU,Houston Rockets,Kandang,Menang,2004-05,3
+2022-23,1629029,Luka Dončić,1610612742,DAL,Dallas Mavericks,22200761,2023-01-30,DAL vs. DET,W,36,17,24.0,5.0,14,18.0,8.0,5.0,53,Dallas Mavericks,DAL,DET,Detroit Pistons,Kandang,Menang,2022-23,4
+2005-06,1717,Dirk Nowitzki,1610612742,DAL,Dallas Mavericks,20501014,2006-03-23,DAL vs. GSW,L,42,16,24.0,3.0,16,17.0,9.0,5.0,51,Dallas Mavericks,DAL,GSW,Golden State Warriors,Kandang,Kalah,2005-06,5
+2021-22,1629029,Luka Dončić,1610612742,DAL,Dallas Mavericks,22100835,2022-02-10,DAL vs. LAC,W,40,17,26.0,7.0,10,14.0,9.0,6.0,51,Dallas Mavericks,DAL,LAC,Los Angeles Clippers,Kandang,Menang,2021-22,6
+2022-23,1629029,Luka Dončić,1610612742,DAL,Dallas Mavericks,22200542,2022-12-31,DAL @ SAS,W,37,18,29.0,6.0,9,15.0,6.0,9.0,51,Dallas Mavericks,DAL,SAS,San Antonio Spurs,Tandang,Menang,2022-23,7
+2025-26,1642843,Cooper Flagg,1610612742,DAL,Dallas Mavericks,22501127,2026-04-03,DAL vs. ORL,L,34,19,30.0,6.0,7,7.0,6.0,3.0,51,Dallas Mavericks,DAL,ORL,Orlando Magic,Kandang,Kalah,2025-26,8
+1994-95,469,Jamal Mashburn,1610612742,DAL,Dallas Mavericks,29400056,1994-11-12,DAL @ CHI,W,43,19,31.0,3.0,9,13.0,10.0,2.0,50,Dallas Mavericks,DAL,CHI,Chicago Bulls,Tandang,Menang,1994-95,9
+1994-95,754,Jim Jackson,1610612742,DAL,Dallas Mavericks,29400149,1994-11-26,DAL @ DEN,W,48,17,28.0,0.0,16,17.0,4.0,5.0,50,Dallas Mavericks,DAL,DEN,Denver Nuggets,Tandang,Menang,1994-95,10
+1977-78,78326,David Thompson,1610612743,DEN,Denver Nuggets,27700898,1978-04-09,DEN @ DET,L,43,28,38.0,,17,20.0,7.0,2.0,73,Denver Nuggets,DEN,DET,Detroit Pistons,Tandang,Kalah,1977-78,1
+2024-25,203999,Nikola Jokić,1610612743,DEN,Denver Nuggets,22401102,2025-04-01,DEN vs. MIN,L,53,18,29.0,6.0,19,24.0,10.0,10.0,61,Denver Nuggets,DEN,MIN,Minnesota Timberwolves,Kandang,Kalah,2024-25,2
+2024-25,203999,Nikola Jokić,1610612743,DEN,Denver Nuggets,22400341,2024-12-07,DEN @ WAS,L,39,22,39.0,3.0,9,13.0,16.0,8.0,56,Denver Nuggets,DEN,WAS,Washington Wizards,Tandang,Kalah,2024-25,3
+2025-26,203999,Nikola Jokić,1610612743,DEN,Denver Nuggets,22500013,2025-12-25,DEN vs. MIN,W,43,15,21.0,4.0,22,23.0,16.0,15.0,56,Denver Nuggets,DEN,MIN,Minnesota Timberwolves,Kandang,Menang,2025-26,4
+2024-25,1627750,Jamal Murray,1610612743,DEN,Denver Nuggets,22400780,2025-02-12,DEN vs. POR,W,42,20,36.0,7.0,8,9.0,4.0,5.0,55,Denver Nuggets,DEN,POR,Portland Trail Blazers,Kandang,Menang,2024-25,5
+2025-26,203999,Nikola Jokić,1610612743,DEN,Denver Nuggets,22500224,2025-11-12,DEN @ LAC,W,34,18,23.0,5.0,14,16.0,12.0,6.0,55,Denver Nuggets,DEN,LAC,Los Angeles Clippers,Tandang,Menang,2025-26,6
+1985-86,76673,Alex English,1610612743,DEN,Denver Nuggets,28500133,1985-11-19,DEN vs. HOU,W,37,21,30.0,0.0,12,12.0,4.0,1.0,54,Denver Nuggets,DEN,HOU,Houston Rockets,Kandang,Menang,1985-86,7
+1990-91,149,Michael Adams,1610612743,DEN,Denver Nuggets,29000909,1991-03-23,DEN vs. MIL,L,43,17,31.0,7.0,13,17.0,5.0,9.0,54,Denver Nuggets,DEN,MIL,Milwaukee Bucks,Kandang,Kalah,1990-91,8
+2025-26,1627750,Jamal Murray,1610612743,DEN,Denver Nuggets,22501059,2026-03-25,DEN vs. DAL,W,41,19,28.0,9.0,6,6.0,6.0,4.0,53,Denver Nuggets,DEN,DAL,Dallas Mavericks,Kandang,Menang,2025-26,9
+2025-26,1627750,Jamal Murray,1610612743,DEN,Denver Nuggets,22500325,2025-12-03,DEN @ IND,W,36,19,25.0,10.0,4,5.0,6.0,4.0,52,Denver Nuggets,DEN,IND,Indiana Pacers,Tandang,Menang,2025-26,10
+2000-01,711,Jerry Stackhouse,1610612765,DET,Detroit Pistons,20001068,2001-04-03,DET @ CHI,W,42,21,36.0,4.0,11,13.0,4.0,5.0,57,Detroit Pistons,DET,CHI,Chicago Bulls,Tandang,Menang,2000-01,1
+1982-83,78369,Kelly Tripucka,1610612765,DET,Detroit Pistons,28200516,1983-01-29,DET vs. CHI,W,37,18,26.0,0.0,20,22.0,6.0,4.0,56,Detroit Pistons,DET,CHI,Chicago Bulls,Kandang,Menang,1982-83,2
+1970-71,76166,Dave Bing,1610612765,DET,Detroit Pistons,27000568,1971-02-21,DET vs. CHI,L,46,22,38.0,,10,10.0,7.0,3.0,54,Detroit Pistons,DET,CHI,Chicago Bulls,Kandang,Kalah,1970-71,3
+1957-58,78628,George Yardley,1610612765,DET,Detroit Pistons,25700207,1958-02-04,DET vs. SYR,W,0,18,31.0,,16,16.0,20.0,,52,Detroit Pistons,DET,SYR,Syracuse Nationals,Kandang,Menang,1957-58,4
+2026-27,1630595,Cade Cunningham,1610612765,DET,Detroit Pistons,22600228,2026-11-12,DET @ WAS,W,48,16,25.0,3.0,17,18.0,5.0,11.0,52,Detroit Pistons,DET,WAS,Washington Wizards,Tandang,Menang,2026-27,5
+1957-58,78628,George Yardley,1610612765,DET,Detroit Pistons,25700158,1958-01-15,DET @ BOS,L,47,17,33.0,,17,19.0,19.0,,51,Detroit Pistons,DET,BOS,Boston Celtics,Tandang,Kalah,1957-58,6
+2006-07,1888,Richard Hamilton,1610612765,DET,Detroit Pistons,20600420,2006-12-27,DET @ NYK,L,55,19,37.0,1.0,12,12.0,2.0,2.0,51,Detroit Pistons,DET,NYK,New York Knicks,Tandang,Kalah,2006-07,7
+2021-22,1630180,Saddiq Bey,1610612765,DET,Detroit Pistons,22101045,2022-03-17,DET @ ORL,W,39,17,27.0,10.0,7,10.0,9.0,4.0,51,Detroit Pistons,DET,ORL,Orlando Magic,Tandang,Menang,2021-22,8
+2018-19,201933,Blake Griffin,1610612765,DET,Detroit Pistons,21800049,2018-10-23,DET vs. PHI,W,44,20,35.0,5.0,5,11.0,14.0,6.0,50,Detroit Pistons,DET,PHI,Philadelphia 76ers,Kandang,Menang,2018-19,9
+2023-24,1630201,Malachi Flynn,1610612765,DET,Detroit Pistons,22301104,2024-04-03,DET @ ATL,L,34,18,25.0,5.0,9,12.0,6.0,5.0,50,Detroit Pistons,DET,ATL,Atlanta Hawks,Tandang,Kalah,2023-24,10
+1961-62,76375,Wilt Chamberlain,1610612744,PHW,Philadelphia Warriors,26100329,1962-03-02,PHW vs. NYK,W,48,36,63.0,,28,32.0,25.0,2.0,100,Golden State Warriors,GSW,NYK,New York Knicks,Kandang,Menang,1961-62,1
+1961-62,76375,Wilt Chamberlain,1610612744,PHW,Philadelphia Warriors,26100105,1961-12-08,PHW vs. LAL,L,63,31,62.0,,16,31.0,43.0,1.0,78,Golden State Warriors,GSW,LAL,Los Angeles Lakers,Kandang,Kalah,1961-62,2
+1961-62,76375,Wilt Chamberlain,1610612744,PHW,Philadelphia Warriors,26100194,1962-01-13,PHW vs. CHP,W,48,29,48.0,,15,25.0,36.0,0.0,73,Golden State Warriors,GSW,CHP,Chicago Packers,Kandang,Menang,1961-62,3
+1962-63,76375,Wilt Chamberlain,1610612744,SFW,San Francisco Warriors,26203001,1962-11-16,SFW @ NYK,W,48,29,43.0,,15,19.0,14.0,1.0,73,Golden State Warriors,GSW,NYK,New York Knicks,Tandang,Menang,1962-63,4
+1962-63,76375,Wilt Chamberlain,1610612744,SFW,San Francisco Warriors,26200030,1962-11-03,SFW @ LAL,L,48,29,48.0,,14,18.0,18.0,1.0,72,Golden State Warriors,GSW,LAL,Los Angeles Lakers,Tandang,Kalah,1962-63,5
+1962-63,76375,Wilt Chamberlain,1610612744,SFW,San Francisco Warriors,26200339,1963-03-10,SFW @ SYR,L,48,27,38.0,,16,22.0,18.0,3.0,70,Golden State Warriors,GSW,SYR,Syracuse Nationals,Tandang,Kalah,1962-63,6
+1960-61,76375,Wilt Chamberlain,1610612744,PHW,Philadelphia Warriors,26000307,1961-03-09,PHW vs. NYK,W,48,27,37.0,,13,17.0,31.0,1.0,67,Golden State Warriors,GSW,NYK,New York Knicks,Kandang,Menang,1960-61,7
+1961-62,76375,Wilt Chamberlain,1610612744,PHW,Philadelphia Warriors,26100293,1962-02-17,PHW @ STL,L,48,26,44.0,,15,20.0,28.0,2.0,67,Golden State Warriors,GSW,STL,St. Louis Hawks,Tandang,Kalah,1961-62,8
+1961-62,76375,Wilt Chamberlain,1610612744,PHW,Philadelphia Warriors,26100317,1962-02-25,PHW vs. NYK,L,48,25,38.0,,17,22.0,21.0,1.0,67,Golden State Warriors,GSW,NYK,New York Knicks,Kandang,Kalah,1961-62,9
+1962-63,76375,Wilt Chamberlain,1610612744,SFW,San Francisco Warriors,26200191,1963-01-11,SFW vs. LAL,L,48,28,47.0,,11,17.0,25.0,1.0,67,Golden State Warriors,GSW,LAL,Los Angeles Lakers,Kandang,Kalah,1962-63,10
+2018-19,201935,James Harden,1610612745,HOU,Houston Rockets,21800710,2019-01-23,HOU @ NYK,W,40,17,38.0,5.0,22,25.0,15.0,4.0,61,Houston Rockets,HOU,NYK,New York Knicks,Tandang,Menang,2018-19,1
+2018-19,201935,James Harden,1610612745,HOU,Houston Rockets,21801084,2019-03-22,HOU vs. SAS,W,37,19,34.0,9.0,14,17.0,7.0,1.0,61,Houston Rockets,HOU,SAS,San Antonio Spurs,Kandang,Menang,2018-19,2
+2017-18,201935,James Harden,1610612745,HOU,Houston Rockets,21700748,2018-01-30,HOU vs. ORL,W,46,19,30.0,5.0,17,18.0,10.0,11.0,60,Houston Rockets,HOU,ORL,Orlando Magic,Kandang,Menang,2017-18,3
+2019-20,201935,James Harden,1610612745,HOU,Houston Rockets,21900282,2019-11-30,HOU vs. ATL,W,31,16,24.0,8.0,20,23.0,3.0,8.0,60,Houston Rockets,HOU,ATL,Atlanta Hawks,Kandang,Menang,2019-20,4
+2019-20,201935,James Harden,1610612745,HOU,Houston Rockets,21900061,2019-10-30,HOU @ WAS,W,38,18,32.0,6.0,17,18.0,3.0,9.0,59,Houston Rockets,HOU,WAS,Washington Wizards,Tandang,Menang,2019-20,5
+2018-19,201935,James Harden,1610612745,HOU,Houston Rockets,21800659,2019-01-16,HOU vs. BKN,L,45,16,34.0,5.0,21,23.0,10.0,6.0,58,Houston Rockets,HOU,BKN,Brooklyn Nets,Kandang,Kalah,2018-19,6
+2018-19,201935,James Harden,1610612745,HOU,Houston Rockets,21800925,2019-02-28,HOU vs. MIA,W,44,16,32.0,8.0,18,18.0,7.0,10.0,58,Houston Rockets,HOU,MIA,Miami Heat,Kandang,Menang,2018-19,7
+1977-78,77669,Calvin Murphy,1610612745,HOU,Houston Rockets,27700767,1978-03-18,HOU vs. NJN,L,48,24,40.0,,9,12.0,6.0,2.0,57,Houston Rockets,HOU,NJN,New Jersey Nets,Kandang,Kalah,1977-78,8
+2018-19,201935,James Harden,1610612745,HOU,Houston Rockets,21800646,2019-01-14,HOU vs. MEM,W,34,17,33.0,6.0,17,18.0,9.0,2.0,57,Houston Rockets,HOU,MEM,Memphis Grizzlies,Kandang,Menang,2018-19,9
+2018-19,201935,James Harden,1610612745,HOU,Houston Rockets,21801070,2019-03-20,HOU @ MEM,L,46,18,39.0,9.0,12,12.0,7.0,8.0,57,Houston Rockets,HOU,MEM,Memphis Grizzlies,Tandang,Kalah,2018-19,10
+1992-93,397,Reggie Miller,1610612754,IND,Indiana Pacers,29200156,1992-11-28,IND @ CHH,W,38,16,29.0,4.0,21,23.0,5.0,8.0,57,Indiana Pacers,IND,CHH,Charlotte Hornets (lama),Tandang,Menang,1992-93,1
+2004-05,979,Jermaine O'Neal,1610612754,IND,Indiana Pacers,20400449,2005-01-04,IND vs. MIL,W,36,18,28.0,0.0,19,25.0,11.0,3.0,55,Indiana Pacers,IND,MIL,Milwaukee Bucks,Kandang,Menang,2004-05,2
+2019-20,203933,T.J. Warren,1610612754,IND,Indiana Pacers,21901242,2020-08-01,IND vs. PHI,W,41,20,29.0,9.0,4,4.0,4.0,3.0,53,Indiana Pacers,IND,PHI,Philadelphia 76ers,Kandang,Menang,2019-20,3
+1980-81,77290,Billy Knight,1610612754,IND,Indiana Pacers,28000171,1980-11-11,IND @ SAN,W,39,19,30.0,0.0,14,16.0,5.0,0.0,52,Indiana Pacers,IND,SAN,SAN,Tandang,Menang,1980-81,4
+2015-16,202331,Paul George,1610612754,IND,Indiana Pacers,21500297,2015-12-05,IND @ UTA,L,42,15,27.0,8.0,10,13.0,8.0,3.0,48,Indiana Pacers,IND,UTA,Utah Jazz,Tandang,Kalah,2015-16,5
+1988-89,456,Chuck Person,1610612754,IND,Indiana Pacers,28800521,1989-01-31,IND @ NYK,L,43,18,30.0,2.0,9,10.0,5.0,3.0,47,Indiana Pacers,IND,NYK,New York Knicks,Tandang,Kalah,1988-89,6
+2017-18,203506,Victor Oladipo,1610612754,IND,Indiana Pacers,21700387,2017-12-10,IND vs. DEN,W,45,15,28.0,6.0,11,13.0,7.0,6.0,47,Indiana Pacers,IND,DEN,Denver Nuggets,Kandang,Menang,2017-18,7
+1988-89,456,Chuck Person,1610612754,IND,Indiana Pacers,28800673,1989-02-28,IND @ SEA,W,43,19,28.0,4.0,3,3.0,13.0,4.0,45,Indiana Pacers,IND,SEA,Seattle SuperSonics,Tandang,Menang,1988-89,8
+2015-16,202331,Paul George,1610612754,IND,Indiana Pacers,21501031,2016-03-19,IND vs. OKC,L,41,14,29.0,4.0,13,15.0,7.0,4.0,45,Indiana Pacers,IND,OKC,Oklahoma City Thunder,Kandang,Kalah,2015-16,9
+1979-80,77290,Billy Knight,1610612754,IND,Indiana Pacers,27900558,1980-01-25,IND vs. SDC,W,43,20,29.0,0.0,4,6.0,13.0,7.0,44,Indiana Pacers,IND,SDC,San Diego Clippers,Kandang,Menang,1979-80,10
+2025-26,201935,James Harden,1610612746,LAC,LA Clippers,22500268,2025-11-22,LAC @ CHA,W,35,17,26.0,10.0,11,14.0,3.0,7.0,55,Los Angeles Clippers,LAC,CHA,Charlotte Hornets,Tandang,Menang,2025-26,1
+2025-26,202695,Kawhi Leonard,1610612746,LAC,LA Clippers,22500445,2025-12-28,LAC vs. DET,W,39,17,26.0,5.0,16,17.0,11.0,2.0,55,Los Angeles Clippers,LAC,DET,Detroit Pistons,Kandang,Menang,2025-26,2
+1973-74,77498,Bob McAdoo,1610612746,BUF,Buffalo Braves,27300544,1974-02-22,BUF vs. BOS,L,48,20,28.0,,12,14.0,22.0,2.0,52,Los Angeles Clippers,LAC,BOS,Boston Celtics,Kandang,Kalah,1973-74,3
+1975-76,77498,Bob McAdoo,1610612746,BUF,Buffalo Braves,27500612,1976-03-17,BUF @ SEA,L,45,18,26.0,,16,22.0,11.0,2.0,52,Los Angeles Clippers,LAC,SEA,Seattle SuperSonics,Tandang,Kalah,1975-76,4
+1990-91,293,Charles Smith,1610612746,LAC,Los Angeles Clippers,29000195,1990-12-01,LAC @ DEN,W,37,17,27.0,0.0,18,21.0,6.0,2.0,52,Los Angeles Clippers,LAC,DEN,Denver Nuggets,Tandang,Menang,1990-91,5
+1974-75,77498,Bob McAdoo,1610612746,BUF,Buffalo Braves,27400614,1975-03-18,BUF @ HOU,L,0,22,31.0,,7,9.0,20.0,6.0,51,Los Angeles Clippers,LAC,HOU,Houston Rockets,Tandang,Kalah,1974-75,6
+1979-80,78548,Freeman Williams,1610612746,SDC,San Diego Clippers,27900528,1980-01-19,SDC @ PHX,L,44,22,34.0,2.0,5,6.0,4.0,3.0,51,Los Angeles Clippers,LAC,PHX,Phoenix Suns,Tandang,Kalah,1979-80,7
+1975-76,77498,Bob McAdoo,1610612746,BUF,Buffalo Braves,27503003,1975-11-20,BUF @ CLE,W,50,22,32.0,,6,8.0,20.0,5.0,50,Los Angeles Clippers,LAC,CLE,Cleveland Cavaliers,Tandang,Menang,1975-76,8
+2017-18,101150,Lou Williams,1610612746,LAC,LA Clippers,21700613,2018-01-10,LAC @ GSW,W,35,16,27.0,8.0,10,10.0,2.0,7.0,50,Los Angeles Clippers,LAC,GSW,Golden State Warriors,Tandang,Menang,2017-18,9
+2024-25,201935,James Harden,1610612746,LAC,LA Clippers,22400898,2025-03-05,LAC vs. DET,W,38,14,24.0,6.0,16,20.0,4.0,5.0,50,Los Angeles Clippers,LAC,DET,Detroit Pistons,Kandang,Menang,2024-25,10
+2005-06,977,Kobe Bryant,1610612747,LAL,Los Angeles Lakers,20500591,2006-01-22,LAL vs. TOR,W,42,28,46.0,7.0,18,20.0,6.0,2.0,81,Los Angeles Lakers,LAL,TOR,Toronto Raptors,Kandang,Menang,2005-06,1
+1960-61,76127,Elgin Baylor,1610612747,LAL,Los Angeles Lakers,26000040,1960-11-15,LAL @ NYK,W,45,28,48.0,,15,19.0,25.0,1.0,71,Los Angeles Lakers,LAL,NYK,New York Knicks,Tandang,Menang,1960-61,2
+1968-69,76375,Wilt Chamberlain,1610612747,LAL,Los Angeles Lakers,26800413,1969-02-09,LAL vs. PHX,W,48,29,35.0,,8,18.0,27.0,4.0,66,Los Angeles Lakers,LAL,PHX,Phoenix Suns,Kandang,Menang,1968-69,3
+2006-07,977,Kobe Bryant,1610612747,LAL,Los Angeles Lakers,20600977,2007-03-16,LAL vs. POR,W,50,23,39.0,8.0,11,12.0,7.0,3.0,65,Los Angeles Lakers,LAL,POR,Portland Trail Blazers,Kandang,Menang,2006-07,4
+1959-60,76127,Elgin Baylor,1610612747,MNL,Minneapolis Lakers,25900025,1959-11-08,MNL vs. BOS,W,0,25,47.0,,14,19.0,17.0,8.0,64,Los Angeles Lakers,LAL,BOS,Boston Celtics,Kandang,Menang,1959-60,5
+1961-62,76127,Elgin Baylor,1610612747,LAL,Los Angeles Lakers,26100105,1961-12-08,LAL @ PHW,W,0,23,55.0,,17,24.0,31.0,7.0,63,Los Angeles Lakers,LAL,PHW,Philadelphia Warriors,Tandang,Menang,1961-62,6
+1961-62,78497,Jerry West,1610612747,LAL,Los Angeles Lakers,26100203,1962-01-17,LAL vs. NYK,W,39,22,36.0,,19,22.0,3.0,3.0,63,Los Angeles Lakers,LAL,NYK,New York Knicks,Kandang,Menang,1961-62,7
+2005-06,977,Kobe Bryant,1610612747,LAL,Los Angeles Lakers,20500359,2005-12-20,LAL vs. DAL,W,33,18,31.0,4.0,22,25.0,8.0,0.0,62,Los Angeles Lakers,LAL,DAL,Dallas Mavericks,Kandang,Menang,2005-06,8
+1951-52,600012,George Mikan,1610612747,MNL,Minneapolis Lakers,25100002,1952-01-20,MNL vs. ROC,W,0,22,45.0,,17,21.0,36.0,,61,Los Angeles Lakers,LAL,ROC,Rochester Royals,Kandang,Menang,1951-52,9
+1999-00,406,Shaquille O'Neal,1610612747,LAL,Los Angeles Lakers,29900856,2000-03-06,LAL @ LAC,W,45,24,35.0,0.0,13,22.0,23.0,3.0,61,Los Angeles Lakers,LAL,LAC,Los Angeles Clippers,Tandang,Menang,1999-00,10
+2021-22,1629630,Ja Morant,1610612763,MEM,Memphis Grizzlies,22100923,2022-02-28,MEM vs. SAS,W,34,22,30.0,4.0,4,7.0,7.0,2.0,52,Memphis Grizzlies,MEM,SAS,San Antonio Spurs,Kandang,Menang,2021-22,1
+2022-23,1629630,Ja Morant,1610612763,MEM,Memphis Grizzlies,22200024,2022-10-21,MEM @ HOU,W,31,17,26.0,5.0,10,13.0,4.0,8.0,49,Memphis Grizzlies,MEM,HOU,Houston Rockets,Tandang,Menang,2022-23,2
+2023-24,1630217,Desmond Bane,1610612763,MEM,Memphis Grizzlies,22301206,2023-12-06,MEM @ DET,W,36,19,31.0,4.0,7,7.0,6.0,8.0,49,Memphis Grizzlies,MEM,DET,Detroit Pistons,Tandang,Menang,2023-24,3
+2021-22,1629630,Ja Morant,1610612763,MEM,Memphis Grizzlies,22100909,2022-02-26,MEM @ CHI,W,36,15,28.0,3.0,13,15.0,4.0,3.0,46,Memphis Grizzlies,MEM,CHI,Chicago Bulls,Tandang,Menang,2021-22,4
+2006-07,2034,Mike Miller,1610612763,MEM,Memphis Grizzlies,20600810,2007-02-21,MEM @ GSW,L,49,16,27.0,9.0,4,6.0,5.0,6.0,45,Memphis Grizzlies,MEM,GSW,Golden State Warriors,Tandang,Kalah,2006-07,5
+2026-27,1629660,Ty Jerome,1610612763,MEM,Memphis Grizzlies,22600089,2026-10-21,MEM vs. UTA,W,32,17,25.0,5.0,6,7.0,7.0,6.0,45,Memphis Grizzlies,MEM,UTA,Utah Jazz,Kandang,Menang,2026-27,6
+2005-06,2200,Pau Gasol,1610612763,MEM,Memphis Grizzlies,20501050,2006-03-28,MEM vs. SEA,L,45,17,28.0,0.0,10,12.0,9.0,3.0,44,Memphis Grizzlies,MEM,SEA,Seattle SuperSonics,Kandang,Kalah,2005-06,7
+2020-21,1629630,Ja Morant,1610612763,MEM,Memphis Grizzlies,22000017,2020-12-23,MEM vs. SAS,L,35,18,27.0,1.0,7,8.0,2.0,9.0,44,Memphis Grizzlies,MEM,SAS,San Antonio Spurs,Kandang,Kalah,2020-21,8
+2021-22,1629630,Ja Morant,1610612763,MEM,Memphis Grizzlies,22100879,2022-02-16,MEM vs. POR,L,38,11,20.0,1.0,21,25.0,5.0,11.0,44,Memphis Grizzlies,MEM,POR,Portland Trail Blazers,Kandang,Kalah,2021-22,9
+2023-24,1628991,Jaren Jackson Jr.,1610612763,MEM,Memphis Grizzlies,22300314,2023-12-13,MEM @ HOU,L,40,15,24.0,3.0,11,13.0,7.0,2.0,44,Memphis Grizzlies,MEM,HOU,Houston Rockets,Tandang,Kalah,2023-24,10
+2025-26,1628389,Bam Adebayo,1610612748,MIA,Miami Heat,22500938,2026-03-10,MIA vs. WAS,W,42,20,43.0,7.0,36,43.0,9.0,3.0,83,Miami Heat,MIA,WAS,Washington Wizards,Kandang,Menang,2025-26,1
+2013-14,2544,LeBron James,1610612748,MIA,Miami Heat,21300893,2014-03-03,MIA vs. CHA,W,41,22,33.0,8.0,9,12.0,7.0,4.0,61,Miami Heat,MIA,CHA,Charlotte Hornets,Kandang,Menang,2013-14,2
+1994-95,779,Glen Rice,1610612748,MIA,Miami Heat,29401046,1995-04-15,MIA vs. ORL,W,45,20,27.0,7.0,9,10.0,4.0,0.0,56,Miami Heat,MIA,ORL,Orlando Magic,Kandang,Menang,1994-95,3
+2008-09,2548,Dwyane Wade,1610612748,MIA,Miami Heat,20801198,2009-04-12,MIA vs. NYK,W,39,19,30.0,6.0,11,13.0,9.0,4.0,55,Miami Heat,MIA,NYK,New York Knicks,Kandang,Menang,2008-09,4
+2010-11,2544,LeBron James,1610612748,MIA,Miami Heat,21000730,2011-02-03,MIA @ ORL,W,43,17,25.0,3.0,14,17.0,11.0,8.0,51,Miami Heat,MIA,ORL,Orlando Magic,Tandang,Menang,2010-11,5
+1995-96,297,Alonzo Mourning,1610612748,MIA,Miami Heat,29501012,1996-03-29,MIA vs. WAS,W,39,17,24.0,0.0,16,17.0,12.0,1.0,50,Miami Heat,MIA,WAS,Washington Wizards,Kandang,Menang,1995-96,6
+2008-09,2548,Dwyane Wade,1610612748,MIA,Miami Heat,20800832,2009-02-22,MIA @ ORL,L,37,17,30.0,2.0,14,15.0,5.0,5.0,50,Miami Heat,MIA,ORL,Orlando Magic,Tandang,Kalah,2008-09,7
+2008-09,2548,Dwyane Wade,1610612748,MIA,Miami Heat,20800979,2009-03-14,MIA vs. UTA,W,52,19,39.0,4.0,8,9.0,10.0,9.0,50,Miami Heat,MIA,UTA,Utah Jazz,Kandang,Menang,2008-09,8
+2004-05,2548,Dwyane Wade,1610612748,MIA,Miami Heat,20401170,2005-04-14,MIA @ PHI,L,49,18,33.0,2.0,10,13.0,10.0,6.0,48,Miami Heat,MIA,PHI,Philadelphia 76ers,Tandang,Kalah,2004-05,9
+2007-08,2548,Dwyane Wade,1610612748,MIA,Miami Heat,20700424,2007-12-28,MIA vs. ORL,L,52,16,21.0,0.0,16,23.0,7.0,11.0,48,Miami Heat,MIA,ORL,Orlando Magic,Kandang,Kalah,2007-08,10
+2023-24,203507,Giannis Antetokounmpo,1610612749,MIL,Milwaukee Bucks,22300315,2023-12-13,MIL vs. IND,W,37,20,28.0,0.0,24,32.0,14.0,3.0,64,Milwaukee Bucks,MIL,IND,Indiana Pacers,Kandang,Menang,2023-24,1
+2024-25,203507,Giannis Antetokounmpo,1610612749,MIL,Milwaukee Bucks,22400223,2024-11-13,MIL vs. DET,W,44,21,34.0,1.0,16,17.0,14.0,7.0,59,Milwaukee Bucks,MIL,DET,Detroit Pistons,Kandang,Menang,2024-25,2
+2006-07,2072,Michael Redd,1610612749,MIL,Milwaukee Bucks,20600087,2006-11-11,MIL vs. UTA,L,46,18,32.0,6.0,15,17.0,2.0,0.0,57,Milwaukee Bucks,MIL,UTA,Utah Jazz,Kandang,Kalah,2006-07,3
+1971-72,76003,Kareem Abdul-Jabbar,1610612749,MIL,Milwaukee Bucks,27100231,1971-12-10,MIL vs. BOS,W,47,23,36.0,,9,11.0,18.0,3.0,55,Milwaukee Bucks,MIL,BOS,Boston Celtics,Kandang,Menang,1971-72,4
+2009-10,201943,Brandon Jennings,1610612749,MIL,Milwaukee Bucks,20900141,2009-11-14,MIL vs. GSW,W,41,21,34.0,7.0,6,8.0,5.0,5.0,55,Milwaukee Bucks,MIL,GSW,Golden State Warriors,Kandang,Menang,2009-10,5
+2022-23,203507,Giannis Antetokounmpo,1610612749,MIL,Milwaukee Bucks,22200561,2023-01-03,MIL vs. WAS,W,37,20,33.0,0.0,15,16.0,10.0,7.0,55,Milwaukee Bucks,MIL,WAS,Washington Wizards,Kandang,Menang,2022-23,6
+2022-23,203507,Giannis Antetokounmpo,1610612749,MIL,Milwaukee Bucks,22200784,2023-02-02,MIL vs. LAC,W,36,21,39.0,2.0,10,15.0,19.0,2.0,54,Milwaukee Bucks,MIL,LAC,Los Angeles Clippers,Kandang,Menang,2022-23,7
+2023-24,203507,Giannis Antetokounmpo,1610612749,MIL,Milwaukee Bucks,22300171,2023-11-09,MIL @ IND,L,36,19,25.0,0.0,16,18.0,12.0,3.0,54,Milwaukee Bucks,MIL,IND,Indiana Pacers,Tandang,Kalah,2023-24,8
+1970-71,76003,Kareem Abdul-Jabbar,1610612749,MIL,Milwaukee Bucks,27000088,1970-11-04,MIL @ CLE,W,45,20,32.0,,13,14.0,11.0,3.0,53,Milwaukee Bucks,MIL,CLE,Cleveland Cavaliers,Tandang,Menang,1970-71,9
+1970-71,76003,Kareem Abdul-Jabbar,1610612749,MIL,Milwaukee Bucks,27000449,1971-01-27,MIL @ BOS,W,48,22,31.0,,9,14.0,14.0,7.0,53,Milwaukee Bucks,MIL,BOS,Boston Celtics,Tandang,Menang,1970-71,10
+2023-24,1626157,Karl-Anthony Towns,1610612750,MIN,Minnesota Timberwolves,22300610,2024-01-22,MIN vs. CHA,L,38,21,35.0,10.0,10,14.0,8.0,2.0,62,Minnesota Timberwolves,MIN,CHA,Charlotte Hornets,Kandang,Kalah,2023-24,1
+2021-22,1626157,Karl-Anthony Towns,1610612750,MIN,Minnesota Timberwolves,22101024,2022-03-14,MIN @ SAS,W,36,19,31.0,7.0,15,16.0,17.0,3.0,60,Minnesota Timberwolves,MIN,SAS,San Antonio Spurs,Tandang,Menang,2021-22,2
+2017-18,1626157,Karl-Anthony Towns,1610612750,MIN,Minnesota Timberwolves,21701120,2018-03-28,MIN vs. ATL,W,41,19,32.0,6.0,12,15.0,15.0,4.0,56,Minnesota Timberwolves,MIN,ATL,Atlanta Hawks,Kandang,Menang,2017-18,3
+2025-26,1630162,Anthony Edwards,1610612750,MIN,Minnesota Timberwolves,22500598,2026-01-17,MIN @ SAS,L,40,19,33.0,9.0,8,10.0,4.0,3.0,55,Minnesota Timberwolves,MIN,SAS,San Antonio Spurs,Tandang,Kalah,2025-26,4
+2024-25,1630162,Anthony Edwards,1610612750,MIN,Minnesota Timberwolves,22400479,2025-01-04,MIN @ DET,L,44,16,31.0,10.0,11,12.0,6.0,2.0,53,Minnesota Timberwolves,MIN,DET,Detroit Pistons,Tandang,Kalah,2024-25,5
+2014-15,2590,Mo Williams,1610612750,MIN,Minnesota Timberwolves,21400567,2015-01-13,MIN @ IND,W,44,19,33.0,6.0,8,9.0,4.0,7.0,52,Minnesota Timberwolves,MIN,IND,Indiana Pacers,Tandang,Menang,2014-15,6
+2011-12,201567,Kevin Love,1610612750,MIN,Minnesota Timberwolves,21100706,2012-03-23,MIN @ OKC,L,49,16,27.0,7.0,12,16.0,14.0,0.0,51,Minnesota Timberwolves,MIN,OKC,Oklahoma City Thunder,Tandang,Kalah,2011-12,7
+2013-14,201147,Corey Brewer,1610612750,MIN,Minnesota Timberwolves,21301183,2014-04-11,MIN vs. HOU,W,45,19,30.0,2.0,11,15.0,2.0,1.0,51,Minnesota Timberwolves,MIN,HOU,Houston Rockets,Kandang,Menang,2013-14,8
+2023-24,1630162,Anthony Edwards,1610612750,MIN,Minnesota Timberwolves,22301152,2024-04-09,MIN vs. WAS,W,38,17,29.0,6.0,11,11.0,6.0,7.0,51,Minnesota Timberwolves,MIN,WAS,Washington Wizards,Kandang,Menang,2023-24,9
+2018-19,201565,Derrick Rose,1610612750,MIN,Minnesota Timberwolves,21800107,2018-10-31,MIN vs. UTA,W,41,19,31.0,4.0,8,11.0,4.0,6.0,50,Minnesota Timberwolves,MIN,UTA,Utah Jazz,Kandang,Menang,2018-19,10
+2015-16,203076,Anthony Davis,1610612740,NOP,New Orleans Pelicans,21500823,2016-02-21,NOP @ DET,W,43,24,34.0,2.0,9,10.0,20.0,4.0,59,New Orleans Pelicans,NOP,DET,Detroit Pistons,Tandang,Menang,2015-16,1
+2017-18,203076,Anthony Davis,1610612740,NOP,New Orleans Pelicans,21700902,2018-02-26,NOP vs. PHX,W,39,16,29.0,0.0,21,26.0,18.0,3.0,53,New Orleans Pelicans,NOP,PHX,Phoenix Suns,Kandang,Menang,2017-18,2
+2002-03,469,Jamal Mashburn,1610612740,NOH,New Orleans Hornets,20200788,2003-02-21,NOH vs. MEM,W,47,17,33.0,4.0,12,12.0,5.0,5.0,50,New Orleans Pelicans,NOP,MEM,Memphis Grizzlies,Kandang,Menang,2002-03,3
+2016-17,203076,Anthony Davis,1610612740,NOP,New Orleans Pelicans,21600010,2016-10-26,NOP vs. DEN,L,41,17,34.0,0.0,16,17.0,15.0,5.0,50,New Orleans Pelicans,NOP,DEN,Denver Nuggets,Kandang,Kalah,2016-17,4
+2024-25,203468,CJ McCollum,1610612740,NOP,New Orleans Pelicans,22400472,2025-01-03,NOP vs. WAS,W,31,18,27.0,10.0,4,4.0,3.0,2.0,50,New Orleans Pelicans,NOP,WAS,Washington Wizards,Kandang,Menang,2024-25,5
+2019-20,1627742,Brandon Ingram,1610612740,NOP,New Orleans Pelicans,21900616,2020-01-16,NOP vs. UTA,W,41,15,25.0,3.0,16,20.0,8.0,6.0,49,New Orleans Pelicans,NOP,UTA,Utah Jazz,Kandang,Menang,2019-20,6
+2017-18,203076,Anthony Davis,1610612740,NOP,New Orleans Pelicans,21700635,2018-01-14,NOP @ NYK,W,50,17,30.0,2.0,12,15.0,17.0,0.0,48,New Orleans Pelicans,NOP,NYK,New York Knicks,Tandang,Menang,2017-18,7
+2018-19,203076,Anthony Davis,1610612740,NOP,New Orleans Pelicans,21800523,2018-12-28,NOP vs. DAL,W,43,20,32.0,0.0,8,11.0,17.0,4.0,48,New Orleans Pelicans,NOP,DAL,Dallas Mavericks,Kandang,Menang,2018-19,8
+2016-17,203076,Anthony Davis,1610612740,NOP,New Orleans Pelicans,21600976,2017-03-11,NOP @ CHA,W,45,18,31.0,4.0,6,8.0,21.0,3.0,46,New Orleans Pelicans,NOP,CHA,Charlotte Hornets,Tandang,Menang,2016-17,9
+2018-19,203076,Anthony Davis,1610612740,NOP,New Orleans Pelicans,21800650,2019-01-14,NOP @ LAC,W,39,16,34.0,2.0,12,12.0,16.0,4.0,46,New Orleans Pelicans,NOP,LAC,Los Angeles Clippers,Tandang,Menang,2018-19,10
+2013-14,2546,Carmelo Anthony,1610612752,NYK,New York Knicks,21300640,2014-01-24,NYK vs. CHA,W,39,23,35.0,6.0,10,10.0,13.0,0.0,62,New York Knicks,NYK,CHA,Charlotte Hornets,Kandang,Menang,2013-14,1
+2023-24,1628973,Jalen Brunson,1610612752,NYK,New York Knicks,22301070,2024-03-29,NYK @ SAS,L,43,25,47.0,5.0,6,6.0,4.0,6.0,61,New York Knicks,NYK,SAS,San Antonio Spurs,Tandang,Kalah,2023-24,2
+1984-85,77264,Bernard King,1610612752,NYK,New York Knicks,28400327,1984-12-25,NYK vs. NJN,L,41,19,30.0,0.0,22,26.0,7.0,4.0,60,New York Knicks,NYK,NJN,New Jersey Nets,Kandang,Kalah,1984-85,3
+1959-60,76902,Richie Guerin,1610612752,NYK,New York Knicks,25900097,1959-12-11,NYK vs. SYR,W,38,18,31.0,,21,26.0,12.0,8.0,57,New York Knicks,NYK,SYR,Syracuse Nationals,Kandang,Menang,1959-60,4
+2022-23,203944,Julius Randle,1610612752,NYK,New York Knicks,22201073,2023-03-20,NYK vs. MIN,L,37,19,29.0,8.0,11,13.0,4.0,1.0,57,New York Knicks,NYK,MIN,Minnesota Timberwolves,Kandang,Kalah,2022-23,5
+1984-85,77264,Bernard King,1610612752,NYK,New York Knicks,28400608,1985-02-16,NYK vs. NJN,L,44,19,33.0,0.0,17,23.0,11.0,3.0,55,New York Knicks,NYK,NJN,New Jersey Nets,Kandang,Kalah,1984-85,6
+2024-25,1628973,Jalen Brunson,1610612752,NYK,New York Knicks,22400429,2024-12-28,NYK @ WAS,W,44,18,31.0,3.0,16,17.0,3.0,9.0,55,New York Knicks,NYK,WAS,Washington Wizards,Tandang,Menang,2024-25,7
+1967-68,77929,Willis Reed,1610612752,NYK,New York Knicks,26700050,1967-11-01,NYK @ LAL,W,0,21,29.0,,11,14.0,18.0,2.0,53,New York Knicks,NYK,LAL,Los Angeles Lakers,Tandang,Menang,1967-68,8
+2002-03,275,Allan Houston,1610612752,NYK,New York Knicks,20200757,2003-02-16,NYK @ LAL,W,43,18,29.0,4.0,13,15.0,4.0,5.0,53,New York Knicks,NYK,LAL,Los Angeles Lakers,Tandang,Menang,2002-03,9
+1984-85,77264,Bernard King,1610612752,NYK,New York Knicks,28400164,1984-11-24,NYK vs. IND,W,36,19,31.0,0.0,14,17.0,7.0,7.0,52,New York Knicks,NYK,IND,Indiana Pacers,Kandang,Menang,1984-85,10
+1973-74,76272,Fred Brown,1610612760,SEA,Seattle SuperSonics,27300679,1974-03-23,SEA @ GOS,W,45,24,37.0,,10,13.0,6.0,3.0,58,Oklahoma City Thunder,OKC,GOS,GOS,Tandang,Menang,1973-74,1
+2016-17,201566,Russell Westbrook,1610612760,OKC,Oklahoma City Thunder,21600946,2017-03-07,OKC vs. POR,L,36,21,39.0,3.0,13,16.0,3.0,9.0,58,Oklahoma City Thunder,OKC,POR,Portland Trail Blazers,Kandang,Kalah,2016-17,2
+2016-17,201566,Russell Westbrook,1610612760,OKC,Oklahoma City Thunder,21601112,2017-03-29,OKC @ ORL,W,42,21,40.0,6.0,9,11.0,13.0,11.0,57,Oklahoma City Thunder,OKC,ORL,Orlando Magic,Tandang,Menang,2016-17,3
+2025-26,1628983,Shai Gilgeous-Alexander,1610612760,OKC,Oklahoma City Thunder,22500005,2025-10-23,OKC @ IND,W,45,15,31.0,2.0,23,26.0,8.0,5.0,55,Oklahoma City Thunder,OKC,IND,Indiana Pacers,Tandang,Menang,2025-26,4
+2006-07,951,Ray Allen,1610612760,SEA,Seattle SuperSonics,20600541,2007-01-12,SEA vs. UTA,W,43,17,32.0,8.0,12,12.0,10.0,5.0,54,Oklahoma City Thunder,OKC,UTA,Utah Jazz,Kandang,Menang,2006-07,5
+2013-14,201142,Kevin Durant,1610612760,OKC,Oklahoma City Thunder,21300592,2014-01-17,OKC vs. GSW,W,44,19,28.0,5.0,11,13.0,4.0,6.0,54,Oklahoma City Thunder,OKC,GSW,Golden State Warriors,Kandang,Menang,2013-14,6
+2014-15,201566,Russell Westbrook,1610612760,OKC,Oklahoma City Thunder,21401197,2015-04-12,OKC @ IND,L,40,21,43.0,5.0,7,11.0,9.0,8.0,54,Oklahoma City Thunder,OKC,IND,Indiana Pacers,Tandang,Kalah,2014-15,7
+2024-25,1628983,Shai Gilgeous-Alexander,1610612760,OKC,Oklahoma City Thunder,22400618,2025-01-22,OKC vs. UTA,W,37,17,35.0,3.0,17,18.0,8.0,5.0,54,Oklahoma City Thunder,OKC,UTA,Utah Jazz,Kandang,Menang,2024-25,8
+1989-90,107,Dale Ellis,1610612760,SEA,Seattle SuperSonics,28900045,1989-11-09,SEA @ MIL,L,69,18,39.0,3.0,14,17.0,7.0,1.0,53,Oklahoma City Thunder,OKC,MIL,Milwaukee Bucks,Tandang,Kalah,1989-90,9
+2012-13,201142,Kevin Durant,1610612760,OKC,Oklahoma City Thunder,21200592,2013-01-18,OKC @ DAL,W,50,13,31.0,5.0,21,21.0,9.0,1.0,52,Oklahoma City Thunder,OKC,DAL,Dallas Mavericks,Tandang,Menang,2012-13,10
+2003-04,1503,Tracy McGrady,1610612753,ORL,Orlando Magic,20300927,2004-03-10,ORL vs. WAS,W,46,20,37.0,5.0,17,26.0,10.0,5.0,62,Orlando Magic,ORL,WAS,Washington Wizards,Kandang,Menang,2003-04,1
+1993-94,406,Shaquille O'Neal,1610612753,ORL,Orlando Magic,29301075,1994-04-20,ORL vs. MIN,W,36,22,31.0,0.0,9,13.0,18.0,4.0,53,Orlando Magic,ORL,MIN,Minnesota Timberwolves,Kandang,Menang,1993-94,2
+2002-03,1503,Tracy McGrady,1610612753,ORL,Orlando Magic,20200784,2003-02-21,ORL vs. CHI,W,33,15,32.0,6.0,16,20.0,5.0,3.0,52,Orlando Magic,ORL,CHI,Chicago Bulls,Kandang,Menang,2002-03,3
+2003-04,1503,Tracy McGrady,1610612753,ORL,Orlando Magic,20300123,2003-11-14,ORL @ DEN,L,41,20,30.0,8.0,3,3.0,6.0,5.0,51,Orlando Magic,ORL,DEN,Denver Nuggets,Tandang,Kalah,2003-04,4
+1992-93,98,Nick Anderson,1610612753,ORL,Orlando Magic,29201082,1993-04-23,ORL @ NJN,W,33,17,25.0,4.0,12,12.0,3.0,2.0,50,Orlando Magic,ORL,NJN,New Jersey Nets,Tandang,Menang,1992-93,5
+2001-02,1503,Tracy McGrady,1610612753,ORL,Orlando Magic,20100877,2002-03-08,ORL vs. WAS,W,42,18,29.0,4.0,10,15.0,10.0,3.0,50,Orlando Magic,ORL,WAS,Washington Wizards,Kandang,Menang,2001-02,6
+2024-25,1631094,Paolo Banchero,1610612753,ORL,Orlando Magic,22400102,2024-10-28,ORL vs. IND,W,40,16,26.0,3.0,15,22.0,13.0,9.0,50,Orlando Magic,ORL,IND,Indiana Pacers,Kandang,Menang,2024-25,7
+1989-90,767,Terry Catledge,1610612753,ORL,Orlando Magic,28900460,1990-01-13,ORL @ GOS,L,41,18,29.0,0.0,13,15.0,9.0,1.0,49,Orlando Magic,ORL,GOS,GOS,Tandang,Kalah,1989-90,8
+1993-94,406,Shaquille O'Neal,1610612753,ORL,Orlando Magic,29300225,1993-12-09,ORL @ IND,L,45,17,25.0,0.0,15,18.0,11.0,3.0,49,Orlando Magic,ORL,IND,Indiana Pacers,Tandang,Kalah,1993-94,9
+1995-96,406,Shaquille O'Neal,1610612753,ORL,Orlando Magic,29500956,1996-03-22,ORL @ WAS,W,45,21,40.0,0.0,7,13.0,17.0,2.0,49,Orlando Magic,ORL,WAS,Washington Wizards,Tandang,Menang,1995-96,10
+2023-24,203954,Joel Embiid,1610612755,PHI,Philadelphia 76ers,22300608,2024-01-22,PHI vs. SAS,W,37,24,41.0,1.0,21,23.0,18.0,5.0,70,Philadelphia 76ers,PHI,SAS,San Antonio Spurs,Kandang,Menang,2023-24,1
+1967-68,76375,Wilt Chamberlain,1610612755,PHL,Philadelphia 76ers,26700185,1967-12-16,PHL @ CHI,W,48,30,40.0,,8,22.0,34.0,2.0,68,Philadelphia 76ers,PHI,CHI,Chicago Bulls,Tandang,Menang,1967-68,2
+1965-66,76375,Wilt Chamberlain,1610612755,PHL,Philadelphia 76ers,26500254,1966-02-07,PHL vs. LAL,W,47,28,43.0,,9,20.0,29.0,2.0,65,Philadelphia 76ers,PHI,LAL,Los Angeles Lakers,Kandang,Menang,1965-66,3
+1965-66,76375,Wilt Chamberlain,1610612755,PHL,Philadelphia 76ers,26500315,1966-03-03,PHL vs. SFW,W,48,26,39.0,,10,19.0,37.0,3.0,62,Philadelphia 76ers,PHI,SFW,San Francisco Warriors,Kandang,Menang,1965-66,4
+2004-05,947,Allen Iverson,1610612755,PHI,Philadelphia 76ers,20400742,2005-02-12,PHI vs. ORL,W,42,17,36.0,2.0,24,27.0,4.0,6.0,60,Philadelphia 76ers,PHI,ORL,Orlando Magic,Kandang,Menang,2004-05,5
+2022-23,203954,Joel Embiid,1610612755,PHI,Philadelphia 76ers,22200195,2022-11-13,PHI vs. UTA,W,37,19,28.0,1.0,20,24.0,11.0,8.0,59,Philadelphia 76ers,PHI,UTA,Utah Jazz,Kandang,Menang,2022-23,6
+1966-67,76375,Wilt Chamberlain,1610612755,PHL,Philadelphia 76ers,26600309,1967-02-13,PHL vs. CIN,W,48,26,34.0,,6,14.0,25.0,6.0,58,Philadelphia 76ers,PHI,CIN,Cincinnati Royals,Kandang,Menang,1966-67,7
+2001-02,947,Allen Iverson,1610612755,PHI,Philadelphia 76ers,20100531,2002-01-15,PHI vs. HOU,W,50,21,42.0,2.0,14,14.0,2.0,6.0,58,Philadelphia 76ers,PHI,HOU,Houston Rockets,Kandang,Menang,2001-02,8
+2000-01,947,Allen Iverson,1610612755,PHI,Philadelphia 76ers,20000477,2001-01-06,PHI @ CLE,W,44,20,30.0,4.0,10,13.0,3.0,3.0,54,Philadelphia 76ers,PHI,CLE,Cleveland Cavaliers,Tandang,Menang,2000-01,9
+2004-05,947,Allen Iverson,1610612755,PHI,Philadelphia 76ers,20400345,2004-12-18,PHI @ MIL,W,40,17,29.0,4.0,16,21.0,8.0,5.0,54,Philadelphia 76ers,PHI,MIL,Milwaukee Bucks,Tandang,Menang,2004-05,10
+2016-17,1626164,Devin Booker,1610612756,PHX,Phoenix Suns,21601076,2017-03-24,PHX @ BOS,L,45,21,40.0,4.0,24,26.0,8.0,6.0,70,Phoenix Suns,PHX,BOS,Boston Celtics,Tandang,Kalah,2016-17,1
+2023-24,1626164,Devin Booker,1610612756,PHX,Phoenix Suns,22300636,2024-01-26,PHX @ IND,L,38,22,37.0,6.0,12,13.0,5.0,4.0,62,Phoenix Suns,PHX,IND,Indiana Pacers,Tandang,Kalah,2023-24,2
+1989-90,1472,Tom Chambers,1610612756,PHX,Phoenix Suns,28900906,1990-03-24,PHX vs. SEA,W,42,22,32.0,0.0,16,18.0,6.0,4.0,60,Phoenix Suns,PHX,SEA,Seattle SuperSonics,Kandang,Menang,1989-90,3
+2018-19,1626164,Devin Booker,1610612756,PHX,Phoenix Suns,21801105,2019-03-25,PHX @ UTA,L,41,19,34.0,5.0,16,17.0,4.0,4.0,59,Phoenix Suns,PHX,UTA,Utah Jazz,Tandang,Kalah,2018-19,4
+2022-23,1626164,Devin Booker,1610612756,PHX,Phoenix Suns,22200444,2022-12-17,PHX vs. NOP,W,42,21,35.0,6.0,10,15.0,6.0,5.0,58,Phoenix Suns,PHX,NOP,New Orleans Pelicans,Kandang,Menang,2022-23,5
+1989-90,1472,Tom Chambers,1610612756,PHX,Phoenix Suns,28900676,1990-02-18,PHX @ GOS,W,43,19,29.0,2.0,16,19.0,8.0,2.0,56,Phoenix Suns,PHX,GOS,GOS,Tandang,Menang,1989-90,6
+2000-01,960,Tony Delk,1610612756,PHX,Phoenix Suns,20000449,2001-01-02,PHX @ SAC,L,50,20,27.0,0.0,13,15.0,6.0,0.0,53,Phoenix Suns,PHX,SAC,Sacramento Kings,Tandang,Kalah,2000-01,7
+2023-24,1626164,Devin Booker,1610612756,PHX,Phoenix Suns,22300588,2024-01-19,PHX @ NOP,W,37,18,30.0,6.0,10,10.0,4.0,5.0,52,Phoenix Suns,PHX,NOP,New Orleans Pelicans,Tandang,Menang,2023-24,8
+2023-24,1626164,Devin Booker,1610612756,PHX,Phoenix Suns,22301092,2024-04-01,PHX @ NOP,W,39,19,28.0,8.0,6,7.0,3.0,9.0,52,Phoenix Suns,PHX,NOP,New Orleans Pelicans,Tandang,Menang,2023-24,9
+2018-19,2037,Jamal Crawford,1610612756,PHX,Phoenix Suns,21801216,2019-04-09,PHX @ DAL,L,38,18,30.0,7.0,8,9.0,5.0,5.0,51,Phoenix Suns,PHX,DAL,Dallas Mavericks,Tandang,Kalah,2018-19,10
+2022-23,203081,Damian Lillard,1610612757,POR,Portland Trail Blazers,22200917,2023-02-26,POR vs. HOU,W,39,22,38.0,13.0,14,14.0,6.0,6.0,71,Portland Trail Blazers,POR,HOU,Houston Rockets,Kandang,Menang,2022-23,1
+2019-20,203081,Damian Lillard,1610612757,POR,Portland Trail Blazers,21900652,2020-01-20,POR vs. GSW,W,45,17,37.0,11.0,16,16.0,10.0,7.0,61,Portland Trail Blazers,POR,GSW,Golden State Warriors,Kandang,Menang,2019-20,2
+2019-20,203081,Damian Lillard,1610612757,POR,Portland Trail Blazers,21901300,2020-08-11,POR @ DAL,W,41,17,32.0,9.0,18,18.0,5.0,8.0,61,Portland Trail Blazers,POR,DAL,Dallas Mavericks,Tandang,Menang,2019-20,3
+2019-20,203081,Damian Lillard,1610612757,POR,Portland Trail Blazers,21900125,2019-11-08,POR vs. BKN,L,40,19,33.0,7.0,15,15.0,4.0,5.0,60,Portland Trail Blazers,POR,BKN,Brooklyn Nets,Kandang,Kalah,2019-20,4
+2022-23,203081,Damian Lillard,1610612757,POR,Portland Trail Blazers,22200727,2023-01-25,POR vs. UTA,W,40,21,29.0,9.0,9,10.0,7.0,8.0,60,Portland Trail Blazers,POR,UTA,Utah Jazz,Kandang,Menang,2022-23,5
+2016-17,203081,Damian Lillard,1610612757,POR,Portland Trail Blazers,21601194,2017-04-08,POR vs. UTA,W,42,18,34.0,9.0,14,16.0,6.0,5.0,59,Portland Trail Blazers,POR,UTA,Utah Jazz,Kandang,Menang,2016-17,6
+2004-05,757,Damon Stoudamire,1610612757,POR,Portland Trail Blazers,20400524,2005-01-14,POR @ NOH,L,43,20,32.0,8.0,6,6.0,0.0,1.0,54,Portland Trail Blazers,POR,NOH,New Orleans Hornets,Tandang,Kalah,2004-05,7
+2008-09,200750,Brandon Roy,1610612757,POR,Portland Trail Blazers,20800376,2008-12-18,POR vs. PHX,W,44,14,27.0,5.0,19,21.0,5.0,6.0,52,Portland Trail Blazers,POR,PHX,Phoenix Suns,Kandang,Menang,2008-09,8
+2009-10,1889,Andre Miller,1610612757,POR,Portland Trail Blazers,20900692,2010-01-30,POR @ DAL,W,42,22,31.0,1.0,7,8.0,5.0,2.0,52,Portland Trail Blazers,POR,DAL,Dallas Mavericks,Tandang,Menang,2009-10,9
+1972-73,77844,Geoff Petrie,1610612757,POR,Portland Trail Blazers,27200382,1973-01-20,POR @ HOU,W,42,19,35.0,,13,14.0,2.0,7.0,51,Portland Trail Blazers,POR,HOU,Houston Rockets,Tandang,Menang,1972-73,10
+2024-25,1628368,De'Aaron Fox,1610612758,SAC,Sacramento Kings,22400020,2024-11-15,SAC vs. MIN,L,44,22,35.0,6.0,10,11.0,3.0,7.0,60,Sacramento Kings,SAC,MIN,Minnesota Timberwolves,Kandang,Kalah,2024-25,1
+1959-60,78388,Jack Twyman,1610612758,CIN,Cincinnati Royals,25900171,1960-01-15,CIN vs. MNL,W,0,21,39.0,,17,20.0,14.0,,59,Sacramento Kings,SAC,MNL,Minneapolis Lakers,Kandang,Menang,1959-60,2
+1964-65,600015,Oscar Robertson,1610612758,CIN,Cincinnati Royals,26400139,1964-12-18,CIN vs. LAL,W,0,17,33.0,,22,23.0,9.0,12.0,56,Sacramento Kings,SAC,LAL,Los Angeles Lakers,Kandang,Menang,1964-65,3
+2015-16,202326,DeMarcus Cousins,1610612758,SAC,Sacramento Kings,21500674,2016-01-25,SAC vs. CHA,L,46,21,30.0,1.0,13,16.0,12.0,4.0,56,Sacramento Kings,SAC,CHA,Charlotte Hornets,Kandang,Kalah,2015-16,4
+1971-72,76054,Nate Archibald,1610612758,CIN,Cincinnati Royals,27100559,1972-02-23,CIN vs. POR,W,44,20,31.0,,15,19.0,3.0,7.0,55,Sacramento Kings,SAC,POR,Portland Trail Blazers,Kandang,Menang,1971-72,5
+2016-17,202326,DeMarcus Cousins,1610612758,SAC,Sacramento Kings,21600428,2016-12-20,SAC vs. POR,W,41,17,28.0,5.0,16,17.0,14.0,1.0,55,Sacramento Kings,SAC,POR,Portland Trail Blazers,Kandang,Menang,2016-17,6
+1972-73,76054,Nate Archibald,1610612758,KCK,Kansas City-Omaha Kings,27200331,1973-01-09,KCK vs. NYK,L,53,18,28.0,,16,17.0,3.0,14.0,52,Sacramento Kings,SAC,NYK,New York Knicks,Kandang,Kalah,1972-73,7
+1972-73,76054,Nate Archibald,1610612758,KCK,Kansas City-Omaha Kings,27200402,1973-01-27,KCK @ ATL,L,48,21,31.0,,10,13.0,8.0,11.0,52,Sacramento Kings,SAC,ATL,Atlanta Hawks,Tandang,Kalah,1972-73,8
+1972-73,76054,Nate Archibald,1610612758,KCK,Kansas City-Omaha Kings,27200132,1972-11-18,KCK vs. HOU,W,48,17,34.0,,17,18.0,1.0,14.0,51,Sacramento Kings,SAC,HOU,Houston Rockets,Kandang,Menang,1972-73,9
+2000-01,185,Chris Webber,1610612758,SAC,Sacramento Kings,20000471,2001-01-05,SAC vs. IND,L,50,24,47.0,0.0,3,6.0,26.0,5.0,51,Sacramento Kings,SAC,IND,Indiana Pacers,Kandang,Kalah,2000-01,10
+1993-94,764,David Robinson,1610612759,SAN,San Antonio Spurs,29301097,1994-04-24,SAN @ LAC,W,44,26,41.0,1.0,18,25.0,14.0,5.0,71,San Antonio Spurs,SAS,LAC,Los Angeles Clippers,Tandang,Menang,1993-94,1
+1977-78,76804,George Gervin,1610612759,SAN,San Antonio Spurs,27700895,1978-04-09,SAN @ NOJ,L,33,23,49.0,,17,20.0,2.0,1.0,63,San Antonio Spurs,SAS,NOJ,New Orleans Jazz,Tandang,Kalah,1977-78,2
+2018-19,200746,LaMarcus Aldridge,1610612759,SAS,San Antonio Spurs,21800619,2019-01-10,SAS vs. OKC,W,49,20,33.0,0.0,16,16.0,9.0,4.0,56,San Antonio Spurs,SAS,OKC,Oklahoma City Thunder,Kandang,Menang,2018-19,3
+1979-80,76804,George Gervin,1610612759,SAN,San Antonio Spurs,27900549,1980-01-23,SAN @ IND,W,39,21,32.0,1.0,12,15.0,5.0,5.0,55,San Antonio Spurs,SAS,IND,Indiana Pacers,Tandang,Menang,1979-80,4
+2008-09,2225,Tony Parker,1610612759,SAS,San Antonio Spurs,20800057,2008-11-05,SAS @ MIN,W,51,22,36.0,2.0,9,10.0,7.0,10.0,55,San Antonio Spurs,SAS,MIN,Minnesota Timberwolves,Tandang,Menang,2008-09,5
+1979-80,76804,George Gervin,1610612759,SAN,San Antonio Spurs,27900467,1980-01-08,SAN vs. DEN,W,43,23,40.0,0.0,7,8.0,3.0,2.0,53,San Antonio Spurs,SAS,DEN,Denver Nuggets,Kandang,Menang,1979-80,6
+2001-02,1495,Tim Duncan,1610612759,SAS,San Antonio Spurs,20100392,2001-12-26,SAS vs. DAL,L,50,19,28.0,0.0,15,15.0,11.0,4.0,53,San Antonio Spurs,SAS,DAL,Dallas Mavericks,Kandang,Kalah,2001-02,7
+1978-79,76804,George Gervin,1610612759,SAN,San Antonio Spurs,27800448,1979-01-11,SAN vs. SDC,W,37,24,33.0,,4,4.0,1.0,4.0,52,San Antonio Spurs,SAS,SDC,San Diego Clippers,Kandang,Menang,1978-79,8
+1989-90,187,Terry Cummings,1610612759,SAN,San Antonio Spurs,28900573,1990-01-31,SAN vs. CHH,W,39,19,32.0,0.0,14,17.0,11.0,2.0,52,San Antonio Spurs,SAS,CHH,Charlotte Hornets (lama),Kandang,Menang,1989-90,9
+1992-93,764,David Robinson,1610612759,SAN,San Antonio Spurs,29200461,1993-01-16,SAN vs. CHH,W,40,20,28.0,1.0,11,15.0,14.0,3.0,52,San Antonio Spurs,SAS,CHH,Charlotte Hornets (lama),Kandang,Menang,1992-93,10
+2020-21,1627832,Fred VanVleet,1610612761,TOR,Toronto Raptors,22000323,2021-02-02,TOR @ ORL,W,37,17,23.0,11.0,9,9.0,3.0,2.0,54,Toronto Raptors,TOR,ORL,Orlando Magic,Tandang,Menang,2020-21,1
+2017-18,201942,DeMar DeRozan,1610612761,TOR,Toronto Raptors,21700546,2018-01-01,TOR vs. MIL,W,43,17,29.0,5.0,13,13.0,5.0,8.0,52,Toronto Raptors,TOR,MIL,Milwaukee Bucks,Kandang,Menang,2017-18,2
+2022-23,1627783,Pascal Siakam,1610612761,TOR,Toronto Raptors,22200471,2022-12-21,TOR @ NYK,W,41,17,25.0,2.0,16,18.0,9.0,7.0,52,Toronto Raptors,TOR,NYK,New York Knicks,Tandang,Menang,2022-23,3
+1999-00,1713,Vince Carter,1610612761,TOR,Toronto Raptors,29900796,2000-02-27,TOR vs. PHX,W,43,17,32.0,4.0,13,13.0,9.0,1.0,51,Toronto Raptors,TOR,PHX,Phoenix Suns,Kandang,Menang,1999-00,4
+2013-14,203082,Terrence Ross,1610612761,TOR,Toronto Raptors,21300647,2014-01-25,TOR vs. LAC,L,44,16,29.0,10.0,9,10.0,9.0,1.0,51,Toronto Raptors,TOR,LAC,Los Angeles Clippers,Kandang,Kalah,2013-14,5
+2000-01,1713,Vince Carter,1610612761,TOR,Toronto Raptors,20000138,2000-11-18,TOR vs. MIL,W,45,14,31.0,3.0,17,18.0,10.0,4.0,48,Toronto Raptors,TOR,MIL,Milwaukee Bucks,Kandang,Menang,2000-01,6
+2005-06,101111,Charlie Villanueva,1610612761,TOR,Toronto Raptors,20501036,2006-03-26,TOR @ MIL,L,46,20,32.0,6.0,2,3.0,9.0,3.0,48,Toronto Raptors,TOR,MIL,Milwaukee Bucks,Tandang,Kalah,2005-06,7
+1999-00,1713,Vince Carter,1610612761,TOR,Toronto Raptors,29900507,2000-01-14,TOR vs. MIL,W,43,20,32.0,3.0,4,4.0,5.0,4.0,47,Toronto Raptors,TOR,MIL,Milwaukee Bucks,Kandang,Menang,1999-00,8
+2000-01,1713,Vince Carter,1610612761,TOR,Toronto Raptors,20000433,2000-12-30,TOR @ PHX,L,44,11,26.0,2.0,22,27.0,6.0,6.0,46,Toronto Raptors,TOR,PHX,Phoenix Suns,Tandang,Kalah,2000-01,9
+2000-01,1713,Vince Carter,1610612761,TOR,Toronto Raptors,20000363,2000-12-20,TOR @ IND,W,50,17,30.0,2.0,9,13.0,2.0,1.0,45,Toronto Raptors,TOR,IND,Indiana Pacers,Tandang,Menang,2000-01,10
+1976-77,77459,Pete Maravich,1610612762,NOJ,New Orleans Jazz,27600656,1977-02-25,NOJ vs. NYK,W,43,26,43.0,,16,19.0,6.0,6.0,68,Utah Jazz,UTA,NYK,New York Knicks,Kandang,Menang,1976-77,1
+1989-90,252,Karl Malone,1610612762,UTH,Utah Jazz,28900547,1990-01-27,UTH vs. MIL,W,33,21,26.0,0.0,19,23.0,18.0,2.0,61,Utah Jazz,UTA,MIL,Milwaukee Bucks,Kandang,Menang,1989-90,2
+1982-83,76504,Adrian Dantley,1610612762,UTH,Utah Jazz,28200204,1982-12-04,UTH vs. CHI,W,38,20,27.0,0.0,17,22.0,9.0,3.0,57,Utah Jazz,UTA,CHI,Chicago Bulls,Kandang,Menang,1982-83,3
+1997-98,252,Karl Malone,1610612762,UTA,Utah Jazz,29701098,1998-04-07,UTA @ GSW,W,43,18,29.0,1.0,19,23.0,9.0,2.0,56,Utah Jazz,UTA,GSW,Golden State Warriors,Tandang,Menang,1997-98,4
+1980-81,76504,Adrian Dantley,1610612762,UTH,Utah Jazz,28000647,1981-02-06,UTH vs. DEN,L,47,24,36.0,0.0,7,8.0,7.0,3.0,55,Utah Jazz,UTA,DEN,Denver Nuggets,Kandang,Kalah,1980-81,5
+1981-82,76504,Adrian Dantley,1610612762,UTH,Utah Jazz,28100887,1982-04-10,UTH vs. DEN,W,45,19,28.0,0.0,15,18.0,12.0,6.0,53,Utah Jazz,UTA,DEN,Denver Nuggets,Kandang,Menang,1981-82,6
+1989-90,252,Karl Malone,1610612762,UTH,Utah Jazz,28900323,1989-12-22,UTH @ CHH,W,43,22,28.0,0.0,8,12.0,17.0,3.0,52,Utah Jazz,UTA,CHH,Charlotte Hornets (lama),Tandang,Menang,1989-90,7
+1976-77,77459,Pete Maravich,1610612762,NOJ,New Orleans Jazz,27600273,1976-12-14,NOJ vs. KCK,W,47,18,38.0,,15,18.0,7.0,6.0,51,Utah Jazz,UTA,KCK,Kansas City Kings,Kandang,Menang,1976-77,8
+1976-77,77459,Pete Maravich,1610612762,NOJ,New Orleans Jazz,27600739,1977-03-18,NOJ @ PHX,W,48,21,34.0,,9,10.0,6.0,1.0,51,Utah Jazz,UTA,PHX,Phoenix Suns,Tandang,Menang,1976-77,9
+1978-79,77993,Truck Robinson,1610612762,NOJ,New Orleans Jazz,27800198,1978-11-21,NOJ vs. NJN,W,44,20,26.0,,11,13.0,16.0,1.0,51,Utah Jazz,UTA,NJN,New Jersey Nets,Kandang,Menang,1978-79,10
+2006-07,2240,Gilbert Arenas,1610612764,WAS,Washington Wizards,20600355,2006-12-17,WAS @ LAL,W,49,17,32.0,5.0,21,27.0,8.0,8.0,60,Washington Wizards,WAS,LAL,Los Angeles Lakers,Tandang,Menang,2006-07,1
+2020-21,203078,Bradley Beal,1610612764,WAS,Washington Wizards,22000109,2021-01-06,WAS @ PHI,L,38,20,35.0,7.0,13,15.0,7.0,5.0,60,Washington Wizards,WAS,PHI,Philadelphia 76ers,Tandang,Kalah,2020-21,2
+1967-68,600006,Earl Monroe,1610612764,BLT,Baltimore Bullets,26700368,1968-02-13,BLT vs. LAL,L,51,20,33.0,,16,22.0,7.0,3.0,56,Washington Wizards,WAS,LAL,Los Angeles Lakers,Kandang,Kalah,1967-68,3
+2019-20,203078,Bradley Beal,1610612764,WAS,Washington Wizards,21900851,2020-02-24,WAS vs. MIL,L,41,19,33.0,8.0,9,10.0,2.0,3.0,55,Washington Wizards,WAS,MIL,Milwaukee Bucks,Kandang,Kalah,2019-20,4
+2006-07,2240,Gilbert Arenas,1610612764,WAS,Washington Wizards,20600391,2006-12-22,WAS @ PHX,W,47,21,37.0,6.0,6,6.0,3.0,4.0,54,Washington Wizards,WAS,PHX,Phoenix Suns,Tandang,Menang,2006-07,5
+1972-73,76386,Phil Chenier,1610612764,BLT,Baltimore Bullets,27200201,1972-12-06,BLT vs. POR,W,42,22,31.0,,9,11.0,1.0,4.0,53,Washington Wizards,WAS,POR,Portland Trail Blazers,Kandang,Menang,1972-73,6
+2019-20,203078,Bradley Beal,1610612764,WAS,Washington Wizards,21900845,2020-02-23,WAS @ CHI,L,39,15,27.0,5.0,18,20.0,5.0,4.0,53,Washington Wizards,WAS,CHI,Chicago Bulls,Tandang,Kalah,2019-20,7
+1990-91,77264,Bernard King,1610612764,WAS,Washington Bullets,29000369,1990-12-29,WAS vs. DEN,W,39,20,35.0,0.0,12,14.0,8.0,6.0,52,Washington Wizards,WAS,DEN,Denver Nuggets,Kandang,Menang,1990-91,8
+2016-17,202322,John Wall,1610612764,WAS,Washington Wizards,21600315,2016-12-06,WAS vs. ORL,L,42,18,31.0,5.0,11,14.0,4.0,8.0,52,Washington Wizards,WAS,ORL,Orlando Magic,Kandang,Kalah,2016-17,9
+2001-02,893,Michael Jordan,1610612764,WAS,Washington Wizards,20100416,2001-12-29,WAS vs. CHH,W,38,21,38.0,0.0,9,10.0,7.0,4.0,51,Washington Wizards,WAS,CHH,Charlotte Hornets (lama),Kandang,Menang,2001-02,10
