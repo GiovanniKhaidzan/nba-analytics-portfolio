@@ -1,2 +1,8 @@
 .env
 .env.*
+__pycache__/
+*.pyc
+
+# Cache & file unduhan gambar berukuran besar
+data/raw/_cache_*/
+data/raw/headshots/
